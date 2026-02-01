@@ -1,0 +1,3 @@
+{
+  "/(authenticated)/progress/page": "app/(authenticated)/progress/page.js"
+}

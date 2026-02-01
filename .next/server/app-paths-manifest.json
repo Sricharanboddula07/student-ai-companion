@@ -1,0 +1,8 @@
+{
+  "/(authenticated)/dashboard/page": "app/(authenticated)/dashboard/page.js",
+  "/(authenticated)/notes/page": "app/(authenticated)/notes/page.js",
+  "/(authenticated)/quiz/page": "app/(authenticated)/quiz/page.js",
+  "/(authenticated)/schedule/page": "app/(authenticated)/schedule/page.js",
+  "/auth/page": "app/auth/page.js",
+  "/page": "app/page.js"
+}

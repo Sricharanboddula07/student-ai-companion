@@ -1,0 +1,3 @@
+{
+  "/(authenticated)/schedule/page": "app/(authenticated)/schedule/page.js"
+}

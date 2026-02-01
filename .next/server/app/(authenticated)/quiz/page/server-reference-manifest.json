@@ -1,0 +1,16 @@
+{
+  "node": {
+    "400b6c01522b3fd70a089655dddb27fbe42dfa0236": {
+      "workers": {
+        "app/(authenticated)/quiz/page": {
+          "moduleId": "[project]/.next-internal/server/app/(authenticated)/quiz/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(authenticated)/quiz/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,39 @@
+{
+  "node": {
+    "400b6c01522b3fd70a089655dddb27fbe42dfa0236": {
+      "workers": {
+        "app/(authenticated)/quiz/page": {
+          "moduleId": "[project]/.next-internal/server/app/(authenticated)/quiz/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(authenticated)/quiz/page": "action-browser"
+      }
+    },
+    "406e52f9643eff5d58ea2a9df6f3608708ee35de7e": {
+      "workers": {
+        "app/(authenticated)/notes/page": {
+          "moduleId": "[project]/.next-internal/server/app/(authenticated)/notes/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(authenticated)/notes/page": "action-browser"
+      }
+    },
+    "408e925101c56c4e51815708799e91ccebfc91de13": {
+      "workers": {
+        "app/(authenticated)/notes/page": {
+          "moduleId": "[project]/.next-internal/server/app/(authenticated)/notes/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(authenticated)/notes/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "wcvuUtM4NAL0D2aNnVz9VtNO1jbCpIkvFyZnyR4xC/4="
+}

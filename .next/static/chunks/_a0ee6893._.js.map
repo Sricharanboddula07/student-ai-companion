@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///D:/MY%20PROJECTS/student-ai-companion/src/app/page.tsx"],"sourcesContent":["'use client';\n\nimport { useAuth } from '@/hooks/use-auth';\nimport { useRouter } from 'next/navigation';\nimport { useEffect } from 'react';\n\nexport default function HomePage() {\n  const { user, loading } = useAuth();\n  const router = useRouter();\n\n  useEffect(() => {\n    if (!loading) {\n      if (user) {\n        router.replace('/dashboard');\n      } else {\n        router.replace('/auth');\n      }\n    }\n  }, [user, loading, router]);\n\n  return (\n    <div className=\"flex h-screen items-center justify-center\">\n      <p>Loading...</p>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;;;;AAGA;AACA;AAJA;;;;;AAMe,SAAS;IACtB,MAAM,EAAE,IAAI,EAAE,OAAO,EAAE,GAAG;IAC1B,MAAM,SAAS,CAAA,GAAA,qIAAA,CAAA,YAAS,AAAD;IAEvB,CAAA,GAAA,6JAAA,CAAA,YAAS,AAAD;8BAAE;YACR,IAAI,CAAC,SAAS;gBACZ,IAAI,MAAM;oBACR,OAAO,OAAO,CAAC;gBACjB,OAAO;oBACL,OAAO,OAAO,CAAC;gBACjB;YACF;QACF;6BAAG;QAAC;QAAM;QAAS;KAAO;IAE1B,qBACE,mLAAC;QAAI,WAAU;kBACb,cAAA,mLAAC;sBAAE;;;AAGT","debugId":null}},
+    {"offset": {"line": 53, "column": 0}, "map": {"version":3,"sources":["file:///D:/MY%20PROJECTS/student-ai-companion/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0],"debugId":null}}]
+}
